@@ -1,23 +1,31 @@
-# Visho Malla Oli · Vince M.
+<p align="center">
+  <a href="https://www.vishomallaoli.com/"><img src="https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif" alt="Animated technology banner" width="700" /></a>
+</p>
 
-**Building personal intelligence systems and better ways to interact with computers.**
+<h1 align="center">Visho Malla Oli · Vince M.</h1>
+<p align="center"><strong>Local AI · Voice Interfaces · Multimodal Research</strong></p>
+<p align="center"><a href="https://www.vishomallaoli.com/">Portfolio</a> · <a href="https://linkedin.com/in/vishomallaoli">LinkedIn</a></p>
 
-[Website](https://www.vishomallaoli.com/) · [LinkedIn](https://linkedin.com/in/vishomallaoli)
+<p align="center">
+  <img src="https://www.vishomallaoli.com/assets/azuria-inframark.png" alt="Azuria Water Solutions" height="72" /> &nbsp;&nbsp;
+  <img src="https://www.vishomallaoli.com/assets/ole-miss.png" alt="Ole Miss" height="72" />
+</p>
+<p align="center">
+  <strong>System Administrator</strong> · Azuria Water Solutions<br />
+  <strong>B.S. Computer Science ’26</strong> · Ole Miss Honors College
+</p>
 
-**WORK** · System Administrator, Azuria Water Solutions  
-**EDUCATION** · B.S. Computer Science (Data Science), Honors College, Ole Miss ’26
+### Building & Researching
 
-## Projects & Research
+| Project | Focus |
+| :--- | :--- |
+| **[FRIDAY](https://github.com/vishomallaoli/friday)** | Local personal AI · In development |
+| **[Beyond Siri](https://www.vishomallaoli.com/#projects)** | On-device voice for macOS · In development |
+| **[Cross-Modal Alignment](https://github.com/vishomallaoli/cross-modal-alignment-thesis)** | Vision-language models · 2026 honors thesis |
 
-**[FRIDAY](https://github.com/vishomallaoli/friday)** · In development  
-Fully Responsive Intelligence, Designed Around You. An always-on, self-hosted personal AI with local inference, voice interaction, and computer control.
-
-**[Beyond Siri](https://www.vishomallaoli.com/#projects)** · In development  
-Experiments in responsive, on-device voice input for macOS. Swift, SwiftUI, and AVFoundation.
-
-**[Cross-Modal Alignment in Vision-Language Models](https://github.com/vishomallaoli/cross-modal-alignment-thesis)** · Honors thesis, 2026  
-A survey and diagnostic study of how vision-language models align visual and textual representations.
-
----
-
-Off the keyboard, I'm learning guitar.
+<p align="center">
+  <img src="https://www.vishomallaoli.com/assets/qwen-icon.svg" alt="Qwen" height="28" /> &nbsp;
+  <img src="https://www.vishomallaoli.com/assets/nvidia-noca-badge.svg" alt="NVIDIA NOCA" height="24" /> &nbsp;
+  <img src="https://www.vishomallaoli.com/assets/swift.png" alt="Swift" height="28" /> &nbsp;
+  <img src="https://www.vishomallaoli.com/assets/swiftui.png" alt="SwiftUI" height="28" />
+</p>
